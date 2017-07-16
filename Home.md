@@ -1,4 +1,4 @@
-# Welcome to the QLTienLuong wiki!
+![](http://www.spiritanimal.info/wp-content/uploads/Wolf-Spirit-Animal-2.jpg)# Welcome to the QLTienLuong wiki!
 ## Được thực hiện bởi nhóm 9:
 ### Đỗ Kim Huy 
 ### Nguyễn Hồng Quân
